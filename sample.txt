@@ -1,0 +1,29 @@
+In the beginning of the data stream, there was a sequence of characters that appeared ordinary at first glance, yet concealed patterns within patterns. The system logged event_after_event_after_event, and each event_after_event carried metadata describing event_after_event transitions. Observers noted that event_after_event_after_event looked suspiciously like event_after_event but not quite identical, leading to repeated scans of the same region of memory.
+
+As the log continued, the phrase alpha_beta_gamma_alpha_beta appeared, followed shortly by alpha_beta_gamma_alpha_beta_gamma. Engineers searched for alpha_beta_gamma, only to encounter alpha_beta_gamma_alpha_beta_gamma_alpha_beta, which forced the algorithm to restart comparisons again and again. Somewhere deep in the buffer, alpha_beta_gamma_alpha_beta_gamma_alpha_beta_gamma_alpha appeared, almost mocking the search process.
+
+Meanwhile, another sequence emerged:
+abababababababababababababababababababababababababab
+This sequence was immediately followed by:
+abababababababababababababababababababababababababac
+The final character changed just enough to invalidate every partial match and force a full backtrack. Moments later, the system repeated:
+abababababababababababababababababababababababababab
+again, and again, and again, with tiny mutations at the very end that made the substring search expensive.
+
+Farther into the text, narrative noise filled the buffer. The quick brown fox jumps over the lazy dog, but the quick brown fox jumps over the lazy doge, and then the quick brown fox jumps over the lazy do, before returning to the quick brown fox jumps over the lazy dog. Each near-match ensured that the algorithm compared nearly every character before failing.
+
+The stream continued uninterrupted. data_packet_0001 followed data_packet_0002 followed data_packet_0003, but interleaved between them were data_packet_0001_extra, data_packet_0001_extended, and data_packet_0001_extension, forcing repeated prefix checks. Somewhere in the middle, data_packet_0001_extension_extension_extension appeared, just long enough to resemble a valid match before diverging.
+
+As time went on, memory filled with phrases like:
+this_is_a_test_this_is_a_test_this_is_a_test_this_is_a_tesx
+this_is_a_test_this_is_a_test_this_is_a_test_this_is_a_test
+this_is_a_test_this_is_a_test_this_is_a_test_this_is_a_tesy
+
+Each variation differed by a single character near the end, ensuring maximal comparison cost. The system kept searching for this_is_a_test_this_is_a_test, encountering thousands of almost-correct instances.
+
+Near the end of the text, the pattern density increased. needle_in_a_haystack needle_in_a_haystack needle_in_a_haystac needle_in_a_haystack needle_in_a_haystacke needle_in_a_haystack needle_in_a_haystack needle_in_a_haystacl. Every miss occurred at the last possible character.
+
+Finally, the buffer closed with a long, monotonous tail:
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy
+
+A single character deviation at the very end ensured that any algorithm still searching would pay the full price one last time.
